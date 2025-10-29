@@ -1,0 +1,128 @@
+.resume-page-container {
+  max-width: 450px;
+  margin: 0 auto;
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.resume-page-container .top-handle {
+  width: 40px;
+  height: 5px;
+  background-color: var(--lightText);
+  border-radius: 2.5px;
+  margin: 12px auto 0;
+  opacity: 0.5;
+}
+
+.resume-page-container .content-wrapper {
+  flex: 1;
+  padding: 24px 20px;
+  padding-bottom: 0;
+}
+
+.resume-page-container .page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--darkText);
+  margin: 0 0 8px 0;
+}
+
+.resume-page-container .page-description {
+  font-size: 14px;
+  color: var(--lightText);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.resume-page-container .application-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.resume-page-container .app-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-page-container .app-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--themeColor);
+  margin-bottom: 4px;
+}
+
+.resume-page-container .app-update-info {
+  font-size: 12px;
+  color: var(--lightText);
+}
+
+.resume-page-container .app-update-info .label {
+  font-weight: 500;
+  margin-right: 4px;
+  color: black;
+}
+
+.resume-page-container .app-update-info .date {
+  font-weight: 500;
+  color: var(--darkText);
+}
+
+.resume-page-container .resume-button {
+  background-color: var(--themeColor);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  min-width: 80px;
+  box-shadow: 0 2px 4px rgba(112, 30, 125, 0.4);
+}
+
+.resume-page-container .resume-button:hover {
+  background-color: #5a1863;
+}
+
+.resume-page-container .separator-text {
+  text-align: center;
+  font-size: 12px;
+  color: var(--lightText);
+  margin: 30px 0 20px 0;
+}
+
+.resume-page-container .button-container {
+  padding: 20px;
+  background-color: white;
+  border-top: 1px solid var(--mediumGray);
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.resume-page-container .continue-button {
+  width: 100%;
+  background-color: var(--themeColor);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 10px rgba(112, 30, 125, 0.4);
+}
+
+.resume-page-container .continue-button:hover {
+  background-color: #5a1863;
+}

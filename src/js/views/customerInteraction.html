@@ -1,0 +1,121 @@
+<link rel="stylesheet" href="../../css/customerInteraction.css">
+<link rel="stylesheet" href="../../css/resumeApplication.css">
+
+    <div class="customer-interaction-container">
+
+      <header class="header">
+        <button class="back-button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M15 18L9 12L15 6"
+              stroke="white"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <h1 class="header-title">Customer Information</h1>
+      </header>
+
+      <aside class="progress-container">
+        <div class="segmented-progress-bar">
+        <span class="segment filled"></span>
+        <span class="segment filled"></span>
+        <span class="segment filled"></span>
+        <span class="segment"></span>
+        <span class="segment"></span>
+    </div>
+    </aside>
+
+    <p class="form-description">Please Enter Your Details</p>
+      <div class="form-content">
+  
+        <div class="form-group">
+          <label for="cnicInput" class="form-label">CNIC Number</label>
+          <oj-input-text
+            id="cnicInput"
+            class="oj-form-control"
+            placeholder="Enter CNIC Number"
+            value="{{cnicValue}}"
+          >
+          </oj-input-text>
+        </div>
+
+
+        <div class="form-group">
+          <label for="nameInput" class="form-label">Name</label>
+          <oj-input-text
+            id="nameInput"
+            class="oj-form-control"
+            placeholder="Enter Your Name"
+            value="{{nameValue}}"
+          >
+          </oj-input-text>
+        </div>
+
+        <div class="form-group">
+          <label for="emailInput" class="form-label">Email</label>
+          <oj-input-text
+            id="emailInput"
+            class="oj-form-control"
+            placeholder="Enter Your Email"
+            value="{{emailValue}}"
+          >
+          </oj-input-text>
+        </div>
+      </div>
+
+      <article style="padding: 0 20px; margin-bottom: 10px;">
+        <button class="past-application-button" data-bind="click: showPastApplications">Past Application</button>
+      </article>
+
+      <div class="button-container">
+        <button class="next-button" data-bind="click: handleNext">Next</button>
+      </div>
+
+      <!-- Slide-up Panel Overlay -->
+      <div class="slide-up-overlay" data-bind="visible: showResumePanel, click: closeResumePanel"></div>
+
+      <!-- Slide-up Panel -->
+      <div class="slide-up-panel" data-bind="css: { 'active': showResumePanel }">
+        <!-- Handle bar for dragging -->
+        <div class="panel-handle" data-bind="click: closeResumePanel">
+          <div class="handle-bar"></div>
+        </div>
+
+        <!-- Panel Content -->
+        <div class="panel-content">
+          <h2 class="panel-title">Resume Application</h2>
+          <p class="panel-subtitle">We have found an old application against your CNIC. Do you wish to continue?</p>
+
+          <!-- Applications List -->
+          <div class="applications-list" data-bind="foreach: pastApplications">
+            <div class="application-item">
+              <div class="application-info">
+                <h3 class="application-title" data-bind="text: title"></h3>
+                <div class="application-meta">
+                  <span class="meta-label">Last Updated</span>
+                  <span class="meta-value" data-bind="text: lastUpdated"></span>
+                </div>
+              </div>
+              <aside>
+        <button class="resume-button" data-bind="click: $parent.handleResume">
+                Resume
+              </button>
+              </aside>
+              
+            </div>
+          </div>
+
+       
+          <div class="divider-text">
+            <span>or you can start new application</span>
+          </div>
+
+          
+          <button class="continue-button" data-bind="click: startNewApplication">Continue</button>
+        </div>
+      </div>
+  </div>
+</div>

@@ -1,0 +1,206 @@
+/* Slide-up Panel Overlay */
+.slide-up-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide-up Panel */
+.slide-up-panel {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #f1f1f1;
+    border-radius: 20px 20px 0 0;
+    max-height: 80vh;
+    z-index: 1000;
+    transform: translateY(100%);
+    transition: transform 0.3s ease-out;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.slide-up-panel.active {
+    transform: translateY(0);
+}
+
+/* Panel Handle */
+.panel-handle {
+    padding: 12px 0 8px 0;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.handle-bar {
+    width: 50px;
+    height: 5px;
+    background-color: #4f4f4f;
+    border-radius: 3px;
+}
+
+/* Panel Content */
+.panel-content {
+    padding: 0 20px 24px 20px;
+    max-height: calc(70vh - 40px);
+    overflow-y: auto;
+}
+
+.panel-title {
+    font-size: 21px;
+    margin-top: 11px;
+    font-weight: 600;
+    color: black;
+}
+
+.panel-subtitle {
+    font-size: 14px;
+    color: #1f1f1f;
+    margin: 0 0 15px 0;
+    line-height: 1.5;
+}
+
+/* Applications List */
+.applications-list {
+    margin-bottom: 20px;
+}
+
+.application-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px;
+    background-color: white;
+    border-radius: 9px;
+    margin-bottom: 12px;
+    border: 1px solid #f0f0f0;
+}
+
+.application-info {
+    flex: 1;
+}
+
+.application-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--themeColor);
+    margin: 0 0 8px 0;
+}
+
+.application-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.meta-label {
+    font-size: 12px;
+    color: #999;
+}
+
+.meta-value {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Resume Button */
+.resume-button {
+    background-color: var(--themeColor);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 19px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.resume-button:hover {
+    background-color: #5a1863;
+}
+
+/* Divider Text */
+.divider-text {
+    text-align: center;
+   margin-bottom: 12px;
+}
+
+.divider-text span {
+    font-size: 14px;
+    color: black; 
+    padding: 0 12px;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* Continue Button */
+.continue-button {
+    width: 100%;
+    background-color: var(--themeColor);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.continue-button:hover {
+    background-color: #5a1863;
+}
+
+.continue-button:active {
+    background-color: #4d1453;
+}
+
+@media (max-width: 400px) {
+    .customer-interaction-container .form-content {
+        padding: 20px 16px;
+    }
+
+    .customer-interaction-container .button-container {
+        padding: 16px;
+    }
+
+    .slide-up-panel {
+        max-width: 100%;
+    }
+
+    .panel-content {
+        padding: 0 16px 20px 16px;
+    }
+
+    .application-item {
+        flex-direction: row;
+        align-items: flex-end;
+        gap: 12px;
+    }
+
+    /* .resume-button {
+        width: 100%;
+    } */
+}

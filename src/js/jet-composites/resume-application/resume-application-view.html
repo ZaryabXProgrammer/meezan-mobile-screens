@@ -1,0 +1,42 @@
+<div class="resume-page-container">
+    <span class="top-handle"></span>
+
+    <div class="content-wrapper">
+        <h1 class="page-title">Resume Application</h1>
+        <p class="page-description">
+            We have found an old application against your
+            CNIC. Do you wish to continue?
+        </p>
+
+        <div data-bind="foreach: applications">
+            <aside class="application-card">
+                <aside class="app-details">
+                    <div class="app-name"
+                         data-bind="text: name"></div>
+                    <div class="app-update-info">
+                        <span class="label">Last
+                            Updated</span>
+                        <span class="date"
+                              data-bind="text: lastUpdated"></span>
+                    </div>
+                </aside>
+
+                <button class="resume-button"
+                        data-bind="click: $parent.resumeApplication">
+                    Resume
+                </button>
+            </aside>
+        </div>
+
+        <div class="separator-text">
+            or you can start new application
+        </div>
+    </div>
+
+    <div class="button-container">
+        <button class="continue-button"
+                data-bind="click: startNewApplication">
+            Continue
+        </button>
+    </div>
+</div>

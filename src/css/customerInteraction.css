@@ -1,0 +1,181 @@
+.customer-interaction-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #f1f1f1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-interaction-container .header {
+    background-color: var(--themeColor);
+    color: white;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.customer-interaction-container .back-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.customer-interaction-container .back-button:hover {
+    opacity: 0.8;
+}
+
+.customer-interaction-container .header-title {
+    font-size: 19px;
+    font-weight: 500;
+    margin: 0;
+    color: white;
+
+}
+
+
+.customer-interaction-container .progress-container {
+    padding: 16px 20px;
+}
+
+.customer-interaction-container .segmented-progress-bar {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.customer-interaction-container .segment {
+    flex: 1;
+    height: 4px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+}
+
+.customer-interaction-container .segment.filled {
+    background: var(--themeColor);
+}
+
+.customer-interaction-container .form-content {
+    flex: 1;
+    padding: 0px 20px;
+}
+
+.customer-interaction-container .form-description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #666;
+    margin-left: 20px;
+}
+
+.customer-interaction-container .form-group {
+    margin-bottom: 20px;
+}
+
+.customer-interaction-container .form-label {
+    display: block;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.customer-interaction-container oj-input-text {
+    width: 100%;
+    display: block;
+}
+
+.customer-interaction-container .oj-form-control {
+    width: 100%;
+}
+
+.customer-interaction-container oj-input-text::part(input) {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 12px 16px;
+    font-size: 14px;
+    background-color: white;
+    width: 100%;
+}
+
+.customer-interaction-container oj-input-text::part(input):focus {
+    outline: none;
+    border-color: var(--themeColor);
+    box-shadow: 0 0 0 2px rgba(112, 30, 125, 0.1);
+}
+
+.customer-interaction-container oj-input-text::part(input)::placeholder {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.customer-interaction-container .oj-inputtext-input {
+    border: 1px solid #dddddd9d !important;
+    border-radius: 4px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    background-color: white !important;
+    width: 100% !important;
+}
+
+.customer-interaction-container .oj-inputtext-input:focus {
+    outline: none !important;
+    border-color: var(--themeColor) !important;
+    box-shadow: 0 0 0 2px rgba(112, 30, 125, 0.1) !important;
+}
+
+.customer-interaction-container .oj-inputtext-input::placeholder {
+    color: #bbb !important;
+    font-size: 14px !important;
+}
+
+.customer-interaction-container .button-container {
+    padding: 20px;
+
+}
+
+.customer-interaction-container .next-button {
+    width: 100%;
+    background-color: var(--themeColor);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.customer-interaction-container .next-button:hover {
+    background-color: #5a1863;
+}
+
+.customer-interaction-container .next-button:active {
+    background-color: #4d1453;
+}
+
+/* Past Application Button */
+.customer-interaction-container .past-application-button {
+    width: 100%;
+    background-color: transparent;
+    color: var(--themeColor);
+    border: 2px solid var(--themeColor);
+    border-radius: 9px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.customer-interaction-container .past-application-button:hover {
+    background-color: var(--themeColor);
+    color: white;
+}
+
